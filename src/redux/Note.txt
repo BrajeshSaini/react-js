@@ -1,0 +1,13 @@
+MERN E-commerce Recommendation
+
+| Feature         | Redux Slice | createAsyncThunk |
+| --------------- | ----------- | ---------------- |
+| Login           | ✅           | ✅                |
+| Register        | ✅           | ✅                |
+| Products        | ✅           | ✅                |
+| Product Details | ✅           | ✅                |
+| Cart            | ✅           | ✅                |
+| Wishlist        | ✅           | ✅                |
+| Orders          | ✅           | ✅                |
+| Categories      | ✅           | ✅                |
+| User Profile    | ✅           | ✅                |
