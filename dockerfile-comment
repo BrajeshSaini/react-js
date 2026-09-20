@@ -1,0 +1,23 @@
+FROM node:22                /*
+                                This tells Docker to use the official Node.js 22 image as the starting point.
+
+                                Think of it as choosing the operating system and runtime for your application.
+                            */
+
+WORKDIR /app                /* Creates (if needed) and switches to the /app directory inside the container. */
+
+COPY package*.json          /*
+                                Copies only package.json and package-lock.json first.
+
+                                This is done because Docker caches layers. If your source code changes but your dependencies do not, Docker wonot reinstall all packages.
+                            */
+
+RUN npm install             /* Installs dependencies inside the image. */
+
+COPY . .                    /* Copies the rest of your project into the image. */
+
+EXPOSE 5173                  /* Documents that your app listens on port 5000. It does not actually publish the port by itself. */
+
+// CMD npm, start           /* Runs your app when the container starts. */
+
+CMD  ["npm", "run", "dev", "--", "--host", "0.0.0.0"]            /* Runs your app when the container starts. for development */
