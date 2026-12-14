@@ -2,7 +2,7 @@ import { createAsyncThunk, createSlice } from '@reduxjs/toolkit';
 import axios from 'axios';
 
 /*
-    Whenever 'Call API' we need 'middleware', because our api work as 'Asynchronous'. SoÍ react redux main api call karne ke liye
+    Whenever 'Call API' we need 'middleware', because our api work as 'Asynchronous'. So in react redux main api call karne ke liye
     'createAsyncThunk()' ka use karte hai.
 
     createAsyncThunk() have some parametter -

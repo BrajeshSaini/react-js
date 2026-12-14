@@ -14,7 +14,7 @@ export const Product = () => {
   // show value process
   // const product_selector = useSelector((state) => state.products)
   const { products, status, error } = useSelector( (state) =>  state.products );
-  // console.log(products);
+  console.log(products);
 
 
   return (

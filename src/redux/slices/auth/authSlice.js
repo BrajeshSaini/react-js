@@ -127,14 +127,14 @@ const authSlice = createSlice({
     // Logout
     reducers:{
         logout:(state) =>{
-             state.user = null;
-                state.token = null;
-                state.isAuthenticate = false;
-                state.status = 'idle';
+            state.user = null;
+            state.token = null;
+            state.isAuthenticate = false;
+            state.status = 'idle';
 
-                // Save to localStorage
-                localStorage.removeItem("user");
-                localStorage.removeItem("token");
+            // Save to localStorage
+            localStorage.removeItem("user");
+            localStorage.removeItem("token");
         }
     }
 })
